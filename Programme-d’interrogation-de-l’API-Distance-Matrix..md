@@ -9,10 +9,14 @@ Cela vous mène sur la page de paramétrage de l’instance.
 
 Il faut lui donner un nom, en minuscules, je l’ai appelé temps.
 
-Pour la suite, je vous suggère de conserver toutes les options par défaut, sauf pour :+1: 
-*le type de machine : f1-micro
-*le disque de démarrage :  choisissez Ubuntu 18
-*le pare feux :  cocher les cases requêtes HTTP et HTTPS.
+Pour la suite, je vous suggère de conserver toutes les options par défaut, sauf pour :
+
+* a
+* b
+
+* le type de machine : f1-micro
+* le disque de démarrage :  choisissez Ubuntu 18
+* le pare feux :  cocher les cases requêtes HTTP et HTTPS.
 
 Une fois l’instance créée, vous pouvez y avoir accès en ouvrant une fenêtre SSH depuis la console.
 
@@ -37,7 +41,7 @@ Vous trouverez ici  (`https://github.com/OlivierNalin/tempsParcours/blob/master/
 Un programme se présente comme un fichier texte que l’on peut éditer avec un éditeur ordinaire (Si vous pratiquez Python, vous utilisez sans doute un « environnement de développement intégré », abrégé IDE en anglais, mais cela n’est pas indispensable). 
 
 Si vous ne cherchez pas à en savoir plus, il vous suffit de recopie le fichier et de remplacer les coordonnées des origines et destinations et la clé d’API par vos propres choix.
-##Lancement du programme sur l’instance
+## Lancement du programme sur l’instance
 Pour que le programme « tourne sur l’instance « temps », il faut dans un premier temps importer le fichier `tempsParcours.py` que vous avez adapté.
 
 Ensuite, depuis la ligne de commande du terminal, copiez `python3  tempsParcours.py` .
