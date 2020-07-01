@@ -32,7 +32,7 @@ Il est aussi possible d’utiliser Ctr-C et Ctr-V pour copier ou coller du texte
 ## Programme python
 Passons maintenant au programme python lui-même.
 
-Vous trouverez ici  (`https://github.com/OlivierNalin/tempsParcours/blob/master/tempsParcours.py`)  un exemple de programme que vous pouvez recopier pour l’adapter.
+Vous trouverez ici  ( [https://github.com/OlivierNalin/tempsParcours/blob/master/tempsParcours.py](https://github.com/OlivierNalin/tempsParcours/blob/master/tempsParcours.py))  un exemple de programme que vous pouvez recopier pour l’adapter.
 
 Un programme se présente comme un fichier texte que l’on peut éditer avec un éditeur ordinaire (Si vous pratiquez Python, vous utilisez sans doute un « environnement de développement intégré », abrégé IDE en anglais, mais cela n’est pas indispensable). 
 
@@ -45,7 +45,7 @@ Ensuite, depuis la ligne de commande du terminal, copiez `python3  tempsParcours
 Le programme se lance et inscrit les résultats dans le fichiers de sortie, `RsFile.csv`.
 
 ##  Lancement automatique
-Linux permet de programmer le lancement d'un programme grace au fichier `crontab` (voir ici :`http://hardware-libre.fr/2014/03/8-exemples-pour-maitriser-linux-cron/`)
+Linux permet de programmer le lancement d'un programme grace au fichier `crontab` (voir ici :[http://hardware-libre.fr/2014/03/8-exemples-pour-maitriser-linux-cron/](http://hardware-libre.fr/2014/03/8-exemples-pour-maitriser-linux-cron/))
 
 Pour éditer ce fichier, il faut entrer la commande :`crontab -e`  qui ouvre un fichier dans l'éditeur de texte (nano est plus facile que vim si vous n'avez jamais pratiqué ces éditeurs).
 
