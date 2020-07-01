@@ -21,16 +21,15 @@ Clique sur le bouton « Créer ».
 Sur le site, console.cloud.google.com, il est utile de connaître le bouton en haut, à gauche sur la barre bleu, qui permet d’accéder au menu et de passer d’une rubrique à gauche.
 Quand vous travaillez à l’intérieur d’un projet, son nom s’affiche dans la barre bleue. (En cliquant sur le nom, on vous proposera de passer sur un autre projet ou d’en créer un nouveau mais ce n’est pas nécessaire pour l’instant). Si vous rencontrez des difficultés, vérifiez que le nom du projet apparaît bien dans la barre bleue.
 
-
-Compte de facturation
+## Compte de facturation
 Il faut aussi créer un « compte de facturation » (console.cloud.google.com/billing) associé au projet.
 Vous pouvez y accéder en passant par le menu et la rubrique « Facturation »
 Même si vous avez l’intention de n’utiliser que des services gratuits, Google impose d’entrer dans la démarche de facturation et émet des facture à zéro euros.
 Pour éviter les mauvaises surprises, si votre banque propose ce service, vous pouvez donner un numéro de carte bancaire « virtuelle », avec un montant maximal d’un euro.
 Google attribue au nouveau compte un crédit de 300€ qui est largement suffisant pour le type d’utilisation envisagée.
 
-Activation de l’API  « Distance Matrix » et clé (key en anglais)
-Pour compléter les informations données ici, vous pouvez aussi vous référer à la documentation oficielle (en anglais) : https://developers.google.com/maps/documentation/distance-matrix
+## Activation de l’API  « Distance Matrix » et clé (key en anglais)
+Pour compléter les informations données ici, vous pouvez aussi vous référer à la documentation officielle (en anglais) : https://developers.google.com/maps/documentation/distance-matrix
 
 Pour utiliser une API, il faut au préalable l’activer ici :
 https://console.cloud.google.com/apis/library/distance-matrix-backend.googleapis.com
