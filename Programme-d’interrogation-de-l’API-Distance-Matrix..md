@@ -10,10 +10,6 @@ Cela vous mène sur la page de paramétrage de l’instance.
 Il faut lui donner un nom, en minuscules, je l’ai appelé temps.
 
 Pour la suite, je vous suggère de conserver toutes les options par défaut, sauf pour :
-
-* a
-* b
-
 * le type de machine : f1-micro
 * le disque de démarrage :  choisissez Ubuntu 18
 * le pare feux :  cocher les cases requêtes HTTP et HTTPS.
@@ -48,6 +44,14 @@ Ensuite, depuis la ligne de commande du terminal, copiez `python3  tempsParcours
 
 Le programme se lance et inscrit les résultats dans le fichiers de sortie, `RsFile.csv`.
 
+##  Lancement automatique
+Linux permet de programmer le lancement d'un programme grace au fichier `crontab` (voir ici :`http://hardware-libre.fr/2014/03/8-exemples-pour-maitriser-linux-cron/`)
+
+Pour éditer ce fichier, il faut entrer la commande :`crontab -e`  qui ouvre un fichier dans l'éditeur de texte (nano est plus facile que vim si vous n'avez jamais pratiqué ces éditeurs).
+
+Il faut écrire la ligne : `*/6 6-9 * * * python3  tempsParcours.py` 
+
+Puis sortir (Ctr-X avec l'éditeur nano)  et enregistrer.
 
 
 
