@@ -49,6 +49,7 @@ Quand vous cliquez sur un point de la carte, dans Google Maps, ces coordonnées 
 Il s’agit de la syntaxe classique d’une requête HTTP, les paramètres (Nom=Valeur) sont séparés par le caractère « & ».
 
 Si cela fonctionne, le navigateur affichera une chaîne de caractères qui est la réponse au format json. Par exemple :
+
 `
 {
    "destination_addresses" : [ "135 Rue le Chatelier, 13015 Marseille, France" ],
@@ -72,6 +73,8 @@ Si cela fonctionne, le navigateur affichera une chaîne de caractères qui est l
    ],
    "status" : "OK"
 }`
+
+
 Dans le format json, les objets sont des structures emboîtées de dictionnaire et de tableaux.
 Le temps de parcours, en seconde, qui nous intéresse se trouve là : rows / duration / value
 Cette structure est adaptée à la lecture par un programme.
