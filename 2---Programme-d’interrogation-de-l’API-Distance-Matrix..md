@@ -56,5 +56,5 @@ Puis sortir (Ctr-X avec l'éditeur nano)  et enregistrer.
 
 * */6 veut dire "toutes les 6 minutes"
 * 6-9 veut dire pour les heures de 6 à 9
-* * * veut dire tous les jours et tous les mois
+* les autres '*' veulent dire tous les jours et tous les mois
 
